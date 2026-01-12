@@ -1,0 +1,7 @@
+{
+  "name": "BrowMap Pro",
+  "description": "Professional eyebrow mapping and analysis tool powered by Gemini AI, designed for estheticians and brow artists.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
